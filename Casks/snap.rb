@@ -1,8 +1,8 @@
 # Homebrew cask template; Scripts/bundle.sh --release fills in version/sha256 and pushes it
 # to SamuelPicasse/homebrew-tap. Install: brew install --cask samuelpicasse/tap/snap
 cask "snap" do
-  version "0.8.0"
-  sha256 "a98d59639e0bb0a5dc4f46a14221bdf079a192942af7536420dd776764f3f0e8"
+  version "0.8.1"
+  sha256 "6b19aca4a912184ae845a04058d6648f1eb9ed06d7db46e0504b8443ed3e8dde"
 
   url "https://github.com/SamuelPicasse/snap/releases/download/v#{version}/Snap.zip"
   name "Snap"
